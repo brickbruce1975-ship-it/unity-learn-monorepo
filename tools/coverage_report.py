@@ -20,7 +20,9 @@ import argparse, os, sys
 import xml.etree.ElementTree as ET
 
 def pct(covered, total):
-    return 100.0 if total == 0 else round(100.0 * covered / total, 1)
+    # 0 lines = no data collected: report 0% so the gate fails loudly
+    # instead of silently "passing" at 100%.
+    return 0.0 if total == 0 else round(100.0 * covered / total, 1)
 
 def main():
     ap = argparse.ArgumentParser()

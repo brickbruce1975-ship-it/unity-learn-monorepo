@@ -6,8 +6,6 @@
     <Nullable>disable</Nullable>
     <IsPackable>false</IsPackable>
     <LangVersion>latest</LangVersion>
-    <!-- Coverage: collect from the linked production sources -->
-    <CoverletOutputFormat>cobertura,lcov</CoverletOutputFormat>
   </PropertyGroup>
 
   <ItemGroup>

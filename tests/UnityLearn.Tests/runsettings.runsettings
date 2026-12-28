@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="XPlat Code Coverage" uri="datacollector://Microsoft/CodeCoverage/2.0" assemblyQualifiedName="CoverletCollector.DataCollection.CoverletCoverageDataCollector, coverlet.collector, Version=6.0.0.0, Culture=neutral, PublicKeyToken=null">
+        <Configuration>
+          <Format>cobertura</Format>
+          <!-- The production game scripts are linked INTO this assembly,
+               so instrument UnityLearn.Tests itself. -->
+          <Include>[UnityLearn.Tests]*</Include>
+          <ExcludeByAttribute>ObsoleteAttribute,GeneratedCodeAttribute,CompilerGeneratedAttribute</ExcludeByAttribute>
+        </Configuration>
+      </DataCollector>
+    </DataCollectors>
+  </DataCollectionRunSettings>
+</RunSettings>
