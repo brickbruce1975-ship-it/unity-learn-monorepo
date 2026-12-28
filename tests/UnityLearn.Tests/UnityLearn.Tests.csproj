@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <LangVersion>latest</LangVersion>
+    <!-- Coverage: collect from the linked production sources -->
+    <CoverletOutputFormat>cobertura,lcov</CoverletOutputFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+    <PackageReference Include="coverlet.collector" Version="6.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Compile the REAL Unity game scripts (linked, not copied) -->
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/CharacterStats.cs" Link="Production/CharacterStats.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/ObjectPool.cs" Link="Production/ObjectPool.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/Weapon.cs" Link="Production/Weapon.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/IDamageable.cs" Link="Production/IDamageable.cs" />
+  </ItemGroup>
+
+</Project>
