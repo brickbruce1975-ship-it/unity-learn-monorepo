@@ -39,15 +39,20 @@ def main():
         sys.exit(2)
 
     root = ET.parse(args.cobertura).getroot()
-    files = {}
+    # Dedupe by (file, line number): Cobertura can repeat a file across
+    # several <class> entries (nested/compiler types), which would
+    # otherwise double-count and exceed 100%.
+    line_hits = {}
     for cls in root.iter("class"):
         filename = cls.get("filename", "?")
-        lines = cls.findall(".//line")
-        total = len(lines)
-        covered = sum(1 for ln in lines if int(ln.get("hits", "0")) > 0)
         short = os.path.basename(filename)
-        prev_total, prev_cov = files.get(short, (0, 0))
-        files[short] = (prev_total + total, prev_cov + covered)
+        bucket = line_hits.setdefault(short, {})
+        for ln in cls.findall(".//line"):
+            number = ln.get("number", "?")
+            hits = int(ln.get("hits", "0"))
+            bucket[number] = max(bucket.get(number, 0), hits)
+    files = {name: (sum(1 for h in hits.values() if h > 0), len(hits))
+             for name, hits in line_hits.items()}
 
     # Only report the game's own scripts, not the UnityEngine stub/tests.
     prod = {k: v for k, v in files.items()
