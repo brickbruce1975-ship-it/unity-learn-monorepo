@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The REAL Unity game scripts, linked (not copied). coverlet
+         instruments this library assembly cleanly in CI. -->
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/CharacterStats.cs" Link="Production/CharacterStats.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/Character.cs" Link="Production/Character.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/ObjectPool.cs" Link="Production/ObjectPool.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/Weapon.cs" Link="Production/Weapon.cs" />
+    <Compile Include="../../projects/junior-programmer/Assets/Scripts/OOP/IDamageable.cs" Link="Production/IDamageable.cs" />
+  </ItemGroup>
+
+</Project>

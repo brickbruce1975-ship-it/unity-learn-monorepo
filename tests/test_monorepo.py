@@ -125,11 +125,13 @@ for path in cs_files:
 
 # ---------- 4. Test project wiring ----------
 csproj = os.path.join(ROOT, "tests/UnityLearn.Tests/UnityLearn.Tests.csproj")
+logic_csproj = os.path.join(ROOT, "tests/UnityLearn.GameLogic/UnityLearn.GameLogic.csproj")
 check("xUnit test project exists", os.path.exists(csproj))
-if os.path.exists(csproj):
-    text = open(csproj).read()
+check("GameLogic library project exists", os.path.exists(logic_csproj))
+if os.path.exists(logic_csproj):
+    text = open(logic_csproj).read()
     for linked in ["CharacterStats.cs", "ObjectPool.cs", "Weapon.cs"]:
-        check(f"csproj links {linked}", linked in text)
+        check(f"GameLogic csproj links {linked}", linked in text)
 
 print(f"\n{len(FAILURES)} failure(s).")
 sys.exit(1 if FAILURES else 0)
