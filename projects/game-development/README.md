@@ -20,3 +20,10 @@ Full tick-off list of every mission/tutorial/quiz: [docs/CURRICULUM.md](docs/CUR
 ## Learn alongside
 
 Follow the pathway on Unity Learn mission-by-mission (audio, VFX, UI, animation, materials/shaders, lighting, certification prep). Use these scripts as the reference implementation for your own game — the pathway's core loop is: prototype → GDD → apply each new skill system to *your* game.
+
+## 🎓 Study & certification prep
+
+This pathway targets the **Unity Certified Associate: Game Developer** exam (100 questions / 90 min / 500 of 700 to pass):
+
+- **[docs/CERTIFICATION_PREP_GUIDE.md](docs/CERTIFICATION_PREP_GUIDE.md)** — domain-by-domain map (all 5 UCA sections → missions → repo scripts), 12-week study plan, pacing strategy, and the high-yield contrasts the exam loves.
+- **[docs/UCA_PRACTICE_QUIZ.md](docs/UCA_PRACTICE_QUIZ.md)** — 20-question timed practice quiz with answer key.

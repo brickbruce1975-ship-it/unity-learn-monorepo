@@ -1,0 +1,81 @@
+name: Validate monorepo structure
+
+# Runs on every push / PR touching the Unity projects, the validator,
+# or the workflows themselves. No Unity Editor needed: this checks the
+# project layout, package manifests and build configs that Unity consumes.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/**"
+      - "tools/**"
+      - "projects.json"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - "projects/**"
+      - "tools/**"
+      - "projects.json"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate project structure & build configs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate all six Unity projects
+        run: python3 tools/validate.py --expect-version "6000."
+
+      - name: Smoke-test the unified launcher
+        run: |
+          python3 tools/launch.py list
+          python3 tools/launch.py path junior-programmer
+          python3 tools/launch.py path game-development
+
+      - name: Check curriculum trackers are populated
+        run: |
+          for f in projects/*/docs/CURRICULUM.md; do
+            count=$(grep -c '^- \[ \]' "$f" || true)
+            echo "$f: $count checklist items"
+            if [ "$count" -lt 10 ]; then
+              echo "::error::$f has only $count items (expected 10+)"
+              exit 1
+            fi
+          done
+
+  manifest-sanity:
+    name: Manifest & version consistency
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: All projects on the same Unity version family
+        run: |
+          for f in projects/*/ProjectSettings/ProjectVersion.txt; do
+            v=$(grep -oP 'm_EditorVersion:\s*\K\S+' "$f")
+            echo "$f -> $v"
+            case "$v" in 6000.*) ;; *) echo "::error::$f version $v not in 6000.x family"; exit 1;; esac
+          done
+
+      - name: Every manifest is valid JSON with dependencies
+        run: |
+          python3 - <<'PY'
+          import glob, json, sys
+          for path in sorted(glob.glob("projects/*/Packages/manifest.json")):
+              data = json.load(open(path))
+              deps = data.get("dependencies") or {}
+              assert deps, f"{path}: empty dependencies"
+              print(f"{path}: {len(deps)} packages OK")
+          PY
