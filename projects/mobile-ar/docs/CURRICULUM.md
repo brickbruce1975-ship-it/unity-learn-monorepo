@@ -1,0 +1,68 @@
+# Mobile AR Development — Full Curriculum Tracker
+
+Source pathway: [https://learn.unity.com/pathway/mobile-ar-development](https://learn.unity.com/pathway/mobile-ar-development) · Foundational · 8 weeks · +600 XP
+
+Tick items off as you complete them on Unity Learn. Code for each mission lives in `Assets/Scripts/`; one-click scene builders are in `Assets/Editor/` (menu: **Unity Learn → …**).
+
+
+## Unit 1: [Get started with AR](https://learn.unity.com/pathway/mobile-ar-development/unit/get-started-with-ar?language=en)
+
+- [ ] [Welcome to AR Development](https://learn.unity.com/pathway/mobile-ar-development/unit/get-started-with-ar/tutorial/welcome-to-the-course-2?language=en) — Get an overview of augmented reality, what this AR learning path covers, and the tools you need to begin developing.
+- [ ] [Configure your AR development environment](https://learn.unity.com/pathway/mobile-ar-development/unit/get-started-with-ar/tutorial/configure-your-ar-development-environment?language=en) — Ensure your computer and mobile device are ready for AR development, then explore a Unity project configured specifically for AR.
+- [ ] [Deploy your project to iOS or Android](https://learn.unity.com/pathway/mobile-ar-development/unit/get-started-with-ar/tutorial/deploy-your-project-to-ios-or-android?language=en) — Deploy your AR project to an iOS or Android device and view a spinning cube in your real-world environment.
+- [ ] [Welcome to AR Development Quiz](https://learn.unity.com/pathway/mobile-ar-development/unit/get-started-with-ar/quiz/welcome-to-ar-development-quiz?language=en) — Use this quiz to check your understanding of core augmented reality concepts and how to begin AR development.
+
+## Unit 2: [Create a basic face filter](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials?language=en)
+
+- [ ] [Set up a face tracking project](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/set-up-a-face-tracking-project?language=en) — Configure your AR face filter project for face detection, tracking, and testing using the provided assets.
+- [ ] [Add a face texture](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/add-a-face-texture?language=en) — Build an AR face effect by adding a 3D mesh overlay and applying both color tints and detailed textures to the user’s face.
+- [ ] [Add accessories to your filter](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/add-accessories-to-your-filter?language=en) — Attach and position 3D accessories on a tracked face, optimize meshes and custom assets, then build and test the app.
+- [ ] [Add animations to your filter](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/add-animations-to-your-filter?language=en) — Discover and apply animations in the Unity Editor to bring face filter accessories to life.
+- [ ] [Add particle effects to your filter](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/add-particle-effects-to-your-filter?language=en) — Attach and customize a particle system on a face filter to enhance AR visuals, then build and test your updated app.
+- [ ] [Add post-processing to your filter](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/add-post-processing-to-your-filter?language=en) — Practice setting up a post-processing volume, adding effects, then building and testing your updated app.
+- [ ] [Submission: Ice cream company filter](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-basic-face-filter-tutorials/tutorial/submission-ice-cream-company-filter?language=en)
+
+## Unit 3: [Create an interactive face filter](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter?language=en)
+
+- [ ] [Build a new scene with glasses](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/build-a-new-scene-with-glasses?language=en) — In this project, you build a face-tracking app where users choose and recolor glasses filters through a simple UI.
+- [ ] [Set up the UI](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/set-up-the-ui?language=en) — Add on-screen buttons to your UI and customize their appearance so users can choose and style glasses.
+- [ ] [Create a visual script to detect a button press](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/create-a-visual-script-to-detect-a-button-press?language=en) — Build your first visual script graph to handle button presses and explore the Visual Scripting editor.
+- [ ] [Turn on the glasses with buttons](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/turn-on-the-glasses-with-buttons?language=en) — Use script graphs and tags to let UI buttons toggle the visibility of multiple pairs of glasses.
+- [ ] [Update your graph to switch between glasses](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/update-your-graph-to-switch-between-glasses?language=en) — Extend your visual scripting graph so only one pair of glasses shows at a time and use custom events to make your scripts more efficient.
+- [ ] [Configure one color button](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/configure-one-color-button?language=en) — Create a script graph and material variables to apply one material to all glasses with a button click.
+- [ ] [Complete the color switching functionality](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/complete-the-color-switching-functionality?language=en) — Create a custom event with arguments to efficiently complete color button functionality across multiple buttons.
+- [ ] [Save and load the glasses](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/save-and-load-the-glasses?language=en) — Learn to store a user’s selection and automatically restore AR glasses when their face returns to the camera view.
+- [ ] [Submission: Ocean-themed face filter](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/tutorial/submission-ocean-themed-face-filter?language=en) — Create an interactive AR face filter for a fictional client campaign focused on promoting ocean conservation.
+- [ ] [Create with AR: Face Filters Quiz](https://learn.unity.com/pathway/mobile-ar-development/unit/interactive-face-filter/quiz/create-with-ar-face-filters-quiz?language=en) — Take this quiz to confirm your grasp of facial tracking workflows and other augmented reality development basics.
+
+## Unit 4: [Create a marker-based AR app](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app?language=en)
+
+- [ ] [Create a new project for marker-based AR](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app/tutorial/create-a-new-project-for-marker-based-ar?language=en) — Set up a marker-based augmented reality project in Unity and test it with a 3D model you choose.
+- [ ] [Spawn an object on an AR Marker](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app/tutorial/spawn-an-object-on-an-ar-marker?language=en) — Configure an augmented reality marker so your selected model appears only when the marker is detected in the scene.
+- [ ] [Add a UI with rotation buttons](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app/tutorial/add-a-ui-with-rotation-buttons?language=en) — Add a user interface with buttons to your scene so users can rotate a placed model and prepare for future UI features.
+- [ ] [Add world space UI to your marker-based app](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app/tutorial/add-world-space-ui-to-your-marker-based-app?language=en) — Build an AR world space canvas with a hover label and toggle button that follows a model in the scene.
+- [ ] [Add spatial audio to your marker-based app](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app/tutorial/add-spatial-audio-to-your-marker-based-app?language=en) — Set up spatial audio so your 3D model plays immersive sound when a button is clicked.
+- [ ] [Submission: Bring art to life with AR](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-marker-based-ar-app/tutorial/submission-bringing-art-to-life-with-ar?language=en)
+
+## Unit 5: [Create a plane detection AR app](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app?language=en)
+
+- [ ] [Set up a scene with plane detection](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/set-up-a-scene-with-plane-detection?language=en) — Start an AR project by creating a new scene and configuring it to detect planes in the environment.
+- [ ] [Detect the user’s touch](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/detect-the-user-s-touch?language=en) — Use Visual Scripting to detect screen taps, track touch positions, and present touch details in a user interface.
+- [ ] [Detect when the user touches a plane](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/detect-when-the-user-touches-a-plane?language=en) — Implement raycasting to detect user touches on planes and trigger a portal when a valid plane is tapped.
+- [ ] [Instantiate the portal on a plane](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/instantiate-the-portal-on-a-plane?language=en) — Learn to instantiate your portal GameObject onto a detected plane after setting up touch input and ray casts.
+- [ ] [Test the frame rate of the portal world](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/test-the-frame-rate-of-the-portal-world?language=en) — Design the portal’s digital world, see it placed on detected planes, and explore key mobile performance and optimization needs.
+- [ ] [Limit the visibility of the portal world](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/limit-the-visibility-of-the-portal-world?language=en) — Refine your portal effect by restricting the inner world view to the portal window for stronger visual impact.
+- [ ] [Submission: AR friend](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/tutorial/submission-ar-friend?language=en)
+- [ ] [Create with AR: markers and planes Quiz](https://learn.unity.com/pathway/mobile-ar-development/unit/create-a-plane-detection-ar-app/quiz/create-with-ar-markers-and-planes-quiz?language=en) — Check your understanding of AR basics focused on AR markers and AR plane detection.
+
+## Unit 6: [AR experience design](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design?language=en)
+
+- [ ] [UFO project overview](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/ufo-project-overview?language=en) — Begin planning an AR port by reviewing the UFO game, exploring the project, researching AR, and starting a design document.
+- [ ] [Explore the Unity project](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/explore-the-unity-project?language=en) — Review the game’s technical design document, scenes, and key script machines and script graphs in the Unity project.
+- [ ] [Begin the AR port](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/begin-the-ar-port?language=en) — Create a new AR project, import existing game assets, and build an initial mobile test version of your AR port.
+- [ ] [Selecting an orientation for your AR game](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/selecting-an-orientation-for-your-ar-game?language=en) — Choose an optimal mobile screen orientation for the UFO game and update the game UI to match it.
+- [ ] [Enable the play area](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/enable-the-play-area?language=en) — Choose an AR anchoring approach, use AR Foundation to instantiate assets, and refine your mobile app through testing.
+- [ ] [Develop the AR UFO movement](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/develop-the-ar-ufo-movement?language=en) — Redesign the UFO movement visual script to create and apply AR-friendly touch controls for mobile devices.
+- [ ] [Develop the AR UFO abduction action](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/develop-the-ar-ufo-abduction-action?language=en) — Redesign the UFO abduction mechanic for mobile by updating its UI and Visual Script.
+- [ ] [Other AR considerations](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/other-ar-considerations?language=en) — Evaluate your mobile AR UFO game’s design and refine key elements to improve the overall AR experience.
+- [ ] [Design your own AR app](https://learn.unity.com/pathway/mobile-ar-development/unit/ar-experience-design/tutorial/design-your-own-ar-app?language=en)

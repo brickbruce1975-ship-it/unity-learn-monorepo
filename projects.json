@@ -1,0 +1,26 @@
+{
+  "essentials": {
+    "path": "projects/essentials",
+    "source_repo": "unity-learn-essentials"
+  },
+  "junior-programmer": {
+    "path": "projects/junior-programmer",
+    "source_repo": "unity-learn-junior-programmer"
+  },
+  "game-development": {
+    "path": "projects/game-development",
+    "source_repo": "unity-learn-game-development"
+  },
+  "creative-core": {
+    "path": "projects/creative-core",
+    "source_repo": "unity-learn-creative-core"
+  },
+  "vr-development": {
+    "path": "projects/vr-development",
+    "source_repo": "unity-learn-vr-development"
+  },
+  "mobile-ar": {
+    "path": "projects/mobile-ar",
+    "source_repo": "unity-learn-mobile-ar"
+  }
+}

@@ -1,0 +1,99 @@
+# Junior Programmer — Full Curriculum Tracker
+
+Source pathway: [https://learn.unity.com/pathway/junior-programmer](https://learn.unity.com/pathway/junior-programmer) · Beginner · 12 weeks · +3000 XP
+
+Tick items off as you complete them on Unity Learn. Code for each mission lives in `Assets/Scripts/`; one-click scene builders are in `Assets/Editor/` (menu: **Unity Learn → …**).
+
+
+## Unit 1: [Player Control](https://learn.unity.com/pathway/junior-programmer/unit/player-control?language=en)
+
+- [ ] [Course Introduction](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/welcome-and-install-the-software?language=en) — Get an overview of the course structure, goals, and tips to make the most of your learning experience.
+- [ ] [Install Unity Software](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/install-unity-software?language=en) — Follow guided steps to create a Unity ID and install Unity Hub, the Unity Editor, and Visual Studio.
+- [ ] [Unit 1 - Introduction](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/unit-1-introduction?language=en) — This introductory video to Unit 1 outlines what you will do to implement Player control.
+- [ ] [Lesson 1.1 - Start your 3D Engines ](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/lesson-1-1-start-your-3d-engines?language=en) — Start your first Unity project in Unity Hub, place a drivable vehicle and obstacle, set a following camera, and customize your Unity Editor layout.
+- [ ] [Lesson 1.2 - Pedal to the Metal](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/1-2-move-the-vehicle-with-your-first-line-of-c?language=en) — Learn to script basic vehicle movement, add physics components for collisions, and duplicate road objects in the Hierarchy window.
+- [ ] [Lesson 1.3 - High Speed Chase](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/1-3-make-the-camera-follow-the-vehicle-with-variables?language=en) — Script a C# camera follow system using variables so the camera tracks a vehicle and keeps the road in view.
+- [ ] [Lesson 1.4 - Step into the Driver's Seat](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/lesson-1-4-use-user-input-to-control-the-vehicle?language=en) — Use methods, vectors, and variables to read arrow key input and drive a vehicle that moves forward, backward, and turns.
+- [ ] [Challenge 1 - Plane Programming](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/challenge-1-plane-programming-1?language=en) — Apply input and camera skills to fly a plane around obstacles with arrow key pitch control and a following camera.
+- [ ] [Lab 1 - Project Design Document](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/lab-1-personal-project-plan?language=en) — Plan your personal project by defining its concept, timeline, and sketch in a complete Design Document.
+- [ ] [Introduction to project management and teamwork](https://learn.unity.com/pathway/junior-programmer/unit/player-control/tutorial/introduction-to-project-management-and-teamwork?language=en) — Explore core concepts and best practices for project planning, production phases, project management, and effective teamwork.
+- [ ] [Quiz 1](https://learn.unity.com/pathway/junior-programmer/unit/player-control/quiz/quiz-1-9s?language=en) — Check your understanding of the skills and concepts covered in Unit 1 of the course.
+
+## Unit 2: [Basic Gameplay](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay?language=en)
+
+- [ ] [Unit 2 - Introduction](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/unit-2-introduction?language=en)
+- [ ] [Lesson 2.1 - Player Positioning](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/lesson-2-1-player-positioning?language=en) — Create a new prototype project and script side-to-side player movement that stays within the play area using if-then logic.
+- [ ] [Lesson 2.2 - Food Flight](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/lesson-2-2-food-flight?language=en) — Implement a projectile prefab launched with the spacebar and add boundaries that remove projectiles and animals leaving the game area.
+- [ ] [Lesson 2.3 - Random Animal Stampede](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/lesson-2-3-random-animal-stampede?language=en) — Learn to script a spawner that creates random animal prefabs at the top of the screen when the user presses the S key.
+- [ ] [Lesson 2.4 - Collision Decisions](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/lesson-2-4-collision-decisions?language=en) — Implement timed animal spawning, collision-based destruction, and a Game Over state in your scene.
+- [ ] [Challenge 2 - Play Fetch](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/challenge-2-play-fetch?language=en) — Tackle a scripting challenge using arrays, random values, collisions, and spawning as a dog catches falling balls before they hit the ground.
+- [ ] [Lab 2 - New Project with Primitives](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/lab-2-new-project-with-primitives?language=en) — Set up a new project using primitive objects and colored materials to block out your scene and frame the camera.
+- [ ] [Quiz 2](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/quiz/quiz-2-z8?language=en) — Use this quiz to check your understanding of the skills and concepts presented in Unit 2.
+- [ ] [Mod the Cube](https://learn.unity.com/pathway/junior-programmer/unit/basic-gameplay/tutorial/mod-the-cube?language=en)
+
+## Unit 3: [Sound and Effects](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects?language=en)
+
+- [ ] [Unit 3 - Introduction](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/unit-3-introduction?language=en) — This introductory video previews Unit 3, where you implement Animation, audio, and particle effects in Unity.
+- [ ] [Lesson 3.1 - Jump Force ](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/lesson-3-1-jump-force-2?language=en) — Build a simple runner prototype where a player character jumps over spawning obstacles using a spacebar-controlled setup.
+- [ ] [Lesson 3.2 - Make the World Whiz By](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/lesson-3-2-make-the-world-whiz-by?language=en) — Implement a looping background, obstacle cleanup, and collision-based game over using script communication in your runner game.
+- [ ] [Lesson 3.3 - Don't Just Stand There](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/lesson-3-3-don-t-just-stand-there-1?language=en) — Animate your character’s running, jumping, and death states with an Animator Controller and sync their timing to gameplay.
+- [ ] [Lesson 3.4 - Particles and Sound Effects](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/particles-and-sound-effects?language=en) — Add music, sound effects, and particle systems to make running, jumping, and crashing feel more dynamic.
+- [ ] [Challenge 3 - Balloons, Bombs, & Booleans](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/challenge-3-bouncy-balloons-bombs-and-booleans-1?language=en) — Use physics, scrolling backgrounds, VFX, and troubleshooting to complete a balloon game that collects tokens and avoids bombs.
+- [ ] [Lab 3 - Player Control](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/tutorial/lab-3-player-control?language=en) — Program basic player movement with constraints by researching, testing, and refining your own C# solution.
+- [ ] [Quiz 3](https://learn.unity.com/pathway/junior-programmer/unit/sound-and-effects/quiz/quiz-3-tt?language=en) — Use this quiz to check your understanding of the skills and concepts covered in Unit 3.
+
+## Unit 4: [Gameplay Mechanics](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics?language=en)
+
+- [ ] [Unit 4 - Introduction](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/unit-4-introduction?language=en) — Get an overview of Unit 4, where you will start implementing new gameplay mechanics.
+- [ ] [Lesson 4.1 - Watch Where You’re Going](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/lesson-4-1-watch-where-you-re-going-2?language=en) — Build a prototype where the camera orbits an island and a textured sphere moves forward or backward with player input.
+- [ ] [Lesson 4.2 - Follow the Player](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/lesson-plan-4-2-follow-the-player?language=en) — Create a textured enemy sphere that spawns randomly, chases the player, and can knock them off the island.
+- [ ] [Lesson 4.3 - PowerUp and CountDown](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/lesson-4-3-powerup-and-countdown?language=en) — Create a randomly spawning powerup that temporarily boosts player strength and visually indicates its active state.
+- [ ] [Lesson 4.4 - For-Loops For Waves](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/lesson-4-4-for-loops-for-waves?language=en) — Configure a wave-based Spawn Manager that increases enemy counts and spawns powerups each round.
+- [ ] [Challenge 4 - Soccer Scripting](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/challenge-4-soccer-scripting-1?language=en) — Apply Sumo Battle skills to fix a soccer-style prototype where waves of enemy balls attack, powerups boost strength, and rounds escalate.
+- [ ] [Lab 4 - Basic Gameplay](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/tutorial/lab-4-basic-gameplay?language=en) — Configure non-player objects with basic movement, collisions, and prefab spawning to establish your game’s core gameplay behavior.
+- [ ] [Quiz 4](https://learn.unity.com/pathway/junior-programmer/unit/gameplay-mechanics/quiz/quiz-4-rg?language=en) — Check your understanding of the skills and concepts covered in Unit 4 with this quiz.
+
+## Unit 5: [User Interface](https://learn.unity.com/pathway/junior-programmer/unit/user-interface?language=en)
+
+- [ ] [Unit 5 - Introduction](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/unit-5-introduction?language=en) — This intro video for Unit 5 outlines what you will do to design and implement a user interface in Unity.
+- [ ] [Lesson 5.1 - Clicky Mouse](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/lesson-5-1-clicky-mouse-1?language=en) — Build a 2D project where good and bad targets spawn with random motion and are destroyed when the player clicks them or they exit the screen.
+- [ ] [Lesson 5.2 - Keeping Score](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/lesson-5-2-keeping-score?language=en) — Add a scoring UI, assign point values to targets, and trigger particle explosions when objects are destroyed on click.
+- [ ] [Lesson 5.3 - Game Over](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/lesson-5-3-game-over-2?language=en) — Create Game Over text and a Restart Game button that stop spawning targets, reset the score, and let users replay the game.
+- [ ] [Lesson 5.4 - What’s the Difficulty?](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/lesson-5-4-what-s-the-difficulty-2?language=en) — Build a title screen with styled text and difficulty buttons that control target spawn rates in your finished game.
+- [ ] [Challenge 5 - Whack-a-Food](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/challenge-5-whack-a-food?language=en) — Debug and refine a whack-a-mole-style UI game by fixing buttons, clicks, score tracking, difficulty, and restart behavior.
+- [ ] [Lab 5 - Swap out your Assets](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/lab-5-swap-out-your-assets?language=en)
+- [ ] [Quiz 5](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/quiz/quiz-5-5o?language=en) — Use this quiz to check your understanding of the skills and concepts from Unit 5.
+- [ ] [Introduction to user feedback and testing](https://learn.unity.com/pathway/junior-programmer/unit/user-interface/tutorial/introduction-to-user-feedback?language=en) — Learn how to plan, run, and integrate user feedback and testing into your design and development process.
+
+## Unit 6: [Publishing Your Project](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project?language=en)
+
+- [ ] [Next Steps - Introduction](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/next-steps-introduction?language=en) — Get introduced to the final course section on preparing for the Unity Certified User exam and finishing your Personal Project.
+- [ ] [Lesson 6.1 - Project Optimization](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/lesson-6-1-project-optimization-1?language=en) — Explore core optimization techniques to boost project performance, especially for larger mobile and web builds.
+- [ ] [Lesson 6.2 - Research and Troubleshooting](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/lesson-6-2-research-and-troubleshooting-2?language=en) — Learn to research and troubleshoot online while adding features to Prototype 1, such as switching between two cameras with a key press.
+- [ ] [Lesson 6.3 - Sharing your Projects](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/lesson-6-3-sharing-your-projects?language=en)
+- [ ] [ECS Survival Guide](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/ecs-survival-guide-1?language=en) — Get a high-level introduction to entity component system (ECS) concepts and how they compare to typical object-oriented or component-based designs.
+- [ ] [Career research and preparation](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/career-research-and-preparation?language=en) — Explore roles, skills, and qualifications to define your career goals and focus your professional portfolio.
+- [ ] [Introduction to portfolios](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/introduction-to-portfolios?language=en) — Review the purpose of a portfolio, plan your own with a flowchart, and start selecting and organizing content to showcase your work.
+- [ ] [Debug the App](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/debug-the-app?language=en)
+- [ ] [Counting Prototype](https://learn.unity.com/pathway/junior-programmer/unit/publishing-your-project/tutorial/counting-prototype?language=en)
+
+## Unit 7: [Manage Scene Flow and Data](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data?language=en)
+
+- [ ] [Set up version control](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/set-up-version-control?language=en) — Learn version control fundamentals, Unity-compatible tools, and how they help you maintain a project over time.
+- [ ] [Explore the sample project](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/explore-the-sample-project?language=en) — Review the project brief, open the Unity project, and identify supporting resources before starting development.
+- [ ] [Principles of object-oriented programming](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/principles-of-object-oriented-programming?language=en) — Learn the core object-oriented programming principles and how they support clean, efficient C# code.
+- [ ] [Create a scene flow](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/create-a-scene-flow?language=en) — Configure scene flow between Menu and Main scenes and script startup and event-based scene loading for your application.
+- [ ] [Implement data persistence between scenes](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/implement-data-persistence-between-scenes?language=en) — Use DontDestroyOnLoad, static constructs, and scripts to persist user-selected data across scenes.
+- [ ] [Implement data persistence between sessions](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/implement-data-persistence-between-sessions?language=en) — Write C# to initialize your app, manage data with lists and dictionaries, and persist user settings between sessions.
+- [ ] [Submission: Data persistence in a new repo](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/tutorial/submission-data-persistence-in-a-new-repo?language=en)
+- [ ] [Quiz: Manage scene flow and data](https://learn.unity.com/pathway/junior-programmer/unit/manage-scene-flow-and-data/quiz/quiz-manage-scene-flow-and-data?language=en) — This quiz checks your understanding of concepts from the Junior Programmer: Manage scene flow and data mission.
+
+## Unit 8: [Apply Object-Oriented Principles](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles?language=en)
+
+- [ ] [Abstraction in object-oriented programming](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/tutorial/abstraction-in-object-oriented-programming-2?language=en) — Learn how abstraction in object-oriented programming hides unnecessary script details and exposes only what users need.
+- [ ] [Inheritance and polymorphism in object-oriented programming](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/tutorial/inheritance-and-polymorphism-in-object-oriented-programming-1?language=en) — Learn how inheritance and polymorphism let child classes share, extend, and override parent class behavior to structure your code.
+- [ ] [Encapsulation in object-oriented programming](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/tutorial/encapsulation-in-object-oriented-programming-2?language=en) — Learn encapsulation in C# to control access with getters and setters and structure classes with clear, single-purpose code.
+- [ ] [Profile code to identify issues](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/tutorial/profile-code-to-identify-issues-2?language=en) — Learn to use the Profiler and Stats window to find CPU, physics, and rendering bottlenecks in your scene.
+- [ ] [Job preparation: Junior Programmer](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/tutorial/job-preparation-junior-programmer-2?language=en) — Review how to show your progress, update your portfolio and resume, and prepare for interviews.
+- [ ] [Quiz: Apply object-oriented principles](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/quiz/quiz-apply-object-oriented-principles?language=en) — This quiz checks your understanding of object-oriented programming principles from the Junior Programmer mission.
+- [ ] [Submission: Programming theory in action](https://learn.unity.com/pathway/junior-programmer/unit/apply-object-oriented-principles/tutorial/submission-programming-theory-in-action?language=en)
