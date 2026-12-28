@@ -10,12 +10,14 @@ on:
     paths:
       - "projects/**"
       - "tools/**"
+      - "tests/**"
       - "projects.json"
       - ".github/workflows/**"
   pull_request:
     paths:
       - "projects/**"
       - "tools/**"
+      - "tests/**"
       - "projects.json"
       - ".github/workflows/**"
   workflow_dispatch:
@@ -79,3 +81,61 @@ jobs:
               assert deps, f"{path}: empty dependencies"
               print(f"{path}: {len(deps)} packages OK")
           PY
+
+  unit-tests:
+    name: Unit tests + code coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # --- Python mirror suite: runs anywhere, no .NET needed ----------
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Python mirror tests (monorepo logic + CharacterStats rules)
+        run: python3 tests/test_monorepo.py
+
+      # --- C# suite: compiles the REAL Unity game scripts headlessly ---
+      - name: Set up .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Run xUnit tests with coverage (coverlet)
+        run: |
+          dotnet test tests/UnityLearn.Tests/UnityLearn.Tests.csproj \
+            --configuration Release \
+            --collect:"XPlat Code Coverage" \
+            --results-directory tests/UnityLearn.Tests/TestResults \
+            --logger "console;verbosity=normal"
+
+      - name: Generate coverage report (table, summary, badge)
+        run: |
+          COB=$(find tests/UnityLearn.Tests/TestResults -name 'coverage.cobertura.xml' | head -1)
+          echo "Cobertura: $COB"
+          python3 tools/coverage_report.py "$COB" \
+            --fail-under 70 \
+            --badge-out coverage-badge.json \
+            --summary-out coverage-summary.md
+          cat coverage-summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload coverage artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: |
+            tests/UnityLearn.Tests/TestResults/**/coverage.cobertura.xml
+            tests/UnityLearn.Tests/TestResults/**/coverage.info
+            coverage-summary.md
+            coverage-badge.json
+          if-no-files-found: warn
+
+      - name: Publish coverage to Codecov
+        if: always()
+        uses: codecov/codecov-action@v4
+        with:
+          files: tests/UnityLearn.Tests/TestResults/**/coverage.cobertura.xml
+          fail_ci_if_error: false
