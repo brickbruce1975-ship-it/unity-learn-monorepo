@@ -13,3 +13,7 @@
 .vs/
 .idea/
 .DS_Store
+
+# ...but the CI test project is real source, not Unity-generated output
+!tests/**/*.csproj
+!tests/**/*.sln

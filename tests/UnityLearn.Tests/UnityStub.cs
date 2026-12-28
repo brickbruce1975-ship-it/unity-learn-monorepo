@@ -27,12 +27,47 @@ namespace UnityEngine
         public string fileName { get; set; }
     }
 
+    [AttributeUsage(AttributeTargets.Field)]
+    public sealed class HeaderAttribute : Attribute
+    {
+        public HeaderAttribute(string header) { }
+    }
+
+    public static class Debug
+    {
+        public static void Log(object message) { }
+        public static void LogWarning(object message) { }
+        public static void LogError(object message) { }
+    }
+
+    public static class Time
+    {
+        public static float deltaTime = 0.016f;
+        public static float unscaledDeltaTime = 0.016f;
+    }
+
     public struct Vector3
     {
         public float x, y, z;
         public Vector3(float x, float y, float z) { this.x = x; this.y = y; this.z = z; }
         public static Vector3 zero => new Vector3(0f, 0f, 0f);
         public static Vector3 one => new Vector3(1f, 1f, 1f);
+        public float magnitude => (float)Math.Sqrt(x * x + y * y + z * z);
+        public Vector3 normalized
+        {
+            get
+            {
+                float m = magnitude;
+                return m > 0f ? new Vector3(x / m, y / m, z / m) : zero;
+            }
+        }
+        public static Vector3 operator +(Vector3 a, Vector3 b) => new Vector3(a.x + b.x, a.y + b.y, a.z + b.z);
+        public static Vector3 operator -(Vector3 a, Vector3 b) => new Vector3(a.x - b.x, a.y - b.y, a.z - b.z);
+        public static Vector3 operator *(Vector3 v, float s) => new Vector3(v.x * s, v.y * s, v.z * s);
+        public static bool operator ==(Vector3 a, Vector3 b) => a.x == b.x && a.y == b.y && a.z == b.z;
+        public static bool operator !=(Vector3 a, Vector3 b) => !(a == b);
+        public override bool Equals(object obj) => obj is Vector3 v && this == v;
+        public override int GetHashCode() => (x, y, z).GetHashCode();
     }
 
     public struct Quaternion
@@ -60,23 +95,27 @@ namespace UnityEngine
         internal void Attach(GameObject go) => owner = go;
     }
 
+    public class MonoBehaviour : Component { }
+
     public class GameObject : Object
     {
         private readonly Transform _transform = new Transform();
         public bool ActiveSelf { get; private set; } = true;
         public Transform transform => _transform;
+        private readonly System.Collections.Generic.List<Component> components = new System.Collections.Generic.List<Component>();
         public GameObject() { _transform.Attach(this); }
         public void SetActive(bool value) => ActiveSelf = value;
         public T AddComponent<T>() where T : Component, new()
         {
             var c = new T();
             c.Attach(this);
+            components.Add(c);
             return c;
         }
         public T GetComponent<T>() where T : class
         {
-            // Stub: only Character lookups are used (IDamageableExtensions.TryDamage);
-            // tests attach components explicitly instead.
+            foreach (var c in components)
+                if (c is T match) return match;
             return null;
         }
     }

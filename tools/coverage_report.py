@@ -49,7 +49,7 @@ def main():
 
     # Only report the game's own scripts, not the UnityEngine stub/tests.
     prod = {k: v for k, v in files.items()
-            if k in ("CharacterStats.cs", "ObjectPool.cs", "Weapon.cs", "IDamageable.cs")}
+            if k in ("CharacterStats.cs", "Character.cs", "ObjectPool.cs", "Weapon.cs", "IDamageable.cs")}
     if not prod:
         prod = files
 
