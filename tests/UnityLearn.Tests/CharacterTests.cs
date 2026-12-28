@@ -76,7 +76,8 @@ public class CharacterTests
 
         attacker.Attack(target);
 
-        Assert.Equal(90, target.Stats.CurrentHealth);
+        // AttackPower 10 through target defense 2 = 8 damage.
+        Assert.Equal(92, target.Stats.CurrentHealth);
     }
 
     [Fact]

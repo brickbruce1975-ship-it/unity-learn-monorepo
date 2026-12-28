@@ -92,6 +92,12 @@ namespace UnityEngine
         private GameObject owner;
         public GameObject gameObject => owner ?? (owner = new GameObject());
         public Transform transform => gameObject.transform;
+        // Unity semantics: Component.name proxies the GameObject's name.
+        public new string name
+        {
+            get => gameObject.name;
+            set => gameObject.name = value;
+        }
         internal void Attach(GameObject go) => owner = go;
     }
 
