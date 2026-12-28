@@ -60,8 +60,9 @@ def main():
     if not prod:
         prod = files
 
-    total_lines = sum(v[0] for v in prod.values())
-    total_cov = sum(v[1] for v in prod.values())
+    # files values are (covered, total) — sum each component correctly.
+    total_cov = sum(v[0] for v in prod.values())
+    total_lines = sum(v[1] for v in prod.values())
     overall = pct(total_cov, total_lines)
 
     print(f"{'File':<22} {'Covered':>8} {'Lines':>6} {'Coverage':>9}")
