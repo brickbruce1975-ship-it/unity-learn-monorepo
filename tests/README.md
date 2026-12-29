@@ -59,3 +59,5 @@ CI can't run the Unity Editor, so the `validate` and `unit-tests` jobs structura
 ### README badge
 
 The badge at the top of the [repo README](../README.md) is a [shields.io endpoint badge](https://shields.io/badges/endpoint-badge) served from the committed [`docs/coverage-badge.json`](../docs/coverage-badge.json). After every successful `unit-tests` run on `main`, the **`badge` job** (in the same workflow, with its own `contents: write` permission — the rest of the workflow stays read-only) downloads the coverage artifacts, regenerates the badge JSON, and commits it back as `github-actions[bot]` with `[skip ci]` when the percentage changed. PRs and forks never trigger it, so untrusted code can't write to `main`.
+
+<!-- badge pipeline verified -->
