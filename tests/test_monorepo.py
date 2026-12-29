@@ -133,5 +133,54 @@ if os.path.exists(logic_csproj):
     for linked in ["CharacterStats.cs", "ObjectPool.cs", "Weapon.cs"]:
         check(f"GameLogic csproj links {linked}", linked in text)
 
+# ---------- 5. In-Unity EditMode tests + coverage badge ----------
+EXPECTED_ASMDEF = {
+    "essentials": "UnityLearn.Essentials",
+    "junior-programmer": "UnityLearn.JuniorProgrammer",
+    "game-development": "UnityLearn.GameDevelopment",
+    "creative-core": "UnityLearn.CreativeCore",
+    "vr-development": "UnityLearn.VRDevelopment",
+    "mobile-ar": "UnityLearn.MobileAR",
+}
+for name in disk:
+    base = os.path.join(ROOT, "projects", name)
+    asm = EXPECTED_ASMDEF.get(name)
+    test_dir = os.path.join(base, "Assets", "Tests", "EditMode")
+    manifest = json.load(open(os.path.join(base, "Packages/manifest.json")))
+    check(f"{name}: test-framework package present",
+          "com.unity.test-framework" in (manifest.get("dependencies") or {}))
+    runtime_asmdef = os.path.join(base, "Assets", "Scripts", f"{asm}.asmdef") if asm else ""
+    check(f"{name}: runtime asmdef exists ({asm})", bool(asm) and os.path.exists(runtime_asmdef))
+    test_asmdef = os.path.join(test_dir, f"{asm}.EditModeTests.asmdef") if asm else ""
+    check(f"{name}: EditMode test asmdef exists", bool(asm) and os.path.exists(test_asmdef))
+    if asm and os.path.exists(test_asmdef):
+        data = json.load(open(test_asmdef))
+        check(f"{name}: EditMode asmdef references runtime + TestAssemblies",
+              asm in data.get("references", [])
+              and "TestAssemblies" in data.get("optionalUnityReferences", [])
+              and data.get("includePlatforms") == ["Editor"])
+    test_files = [f for f in os.listdir(test_dir) if f.endswith(".cs")] \
+        if os.path.isdir(test_dir) else []
+    check(f"{name}: EditMode test sources present", len(test_files) >= 1,
+          f"found {test_files}")
+    for f in test_files:
+        src = open(os.path.join(test_dir, f), encoding="utf-8").read()
+        # ReflectionTestUtil.cs is a shared helper, not a test class.
+        check(f"{name}: {f} uses NUnit",
+              "NUnit.Framework" in src or f == "ReflectionTestUtil.cs")
+        check(f"{name}: {f} has [Test] methods", "[Test]" in src or f == "ReflectionTestUtil.cs")
+
+badge_path = os.path.join(ROOT, "docs", "coverage-badge.json")
+check("coverage badge JSON exists", os.path.exists(badge_path))
+if os.path.exists(badge_path):
+    badge = json.load(open(badge_path))
+    check("coverage badge is a shields.io badge",
+          badge.get("schemaVersion") == 1 and badge.get("label") == "coverage"
+          and str(badge.get("message", "")).endswith("%"))
+
+readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+check("README shows the coverage badge",
+      "docs/coverage-badge.json" in readme and "img.shields.io/endpoint" in readme)
+
 print(f"\n{len(FAILURES)} failure(s).")
 sys.exit(1 if FAILURES else 0)

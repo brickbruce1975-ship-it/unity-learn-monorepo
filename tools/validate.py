@@ -37,6 +37,29 @@ def check_project(name, expect_prefix):
         if not os.path.exists(os.path.join(base, rel)):
             err(f"[{name}] missing required path: {rel}")
 
+    # EditMode test infrastructure (Unity Test Framework): every project
+    # must ship an EditMode test assembly referencing its runtime asmdef.
+    test_dir = os.path.join(base, "Assets", "Tests", "EditMode")
+    if not os.path.isdir(test_dir):
+        err(f"[{name}] missing EditMode test folder: Assets/Tests/EditMode")
+    else:
+        test_asmdefs = [f for f in os.listdir(test_dir) if f.endswith(".asmdef")]
+        test_sources = [f for f in os.listdir(test_dir) if f.endswith(".cs")]
+        if not test_asmdefs:
+            err(f"[{name}] no EditMode test asmdef under Assets/Tests/EditMode")
+        if not test_sources:
+            err(f"[{name}] no EditMode test sources under Assets/Tests/EditMode")
+        manifest = {}
+        manifest_path = os.path.join(base, "Packages/manifest.json")
+        if os.path.exists(manifest_path):
+            try:
+                manifest = json.load(open(manifest_path, encoding="utf-8"))
+            except Exception:
+                manifest = {}
+        if "com.unity.test-framework" not in (manifest.get("dependencies") or {}):
+            err(f"[{name}] manifest.json: com.unity.test-framework missing "
+                f"(required for EditMode tests)")
+
     manifest_path = os.path.join(base, "Packages/manifest.json")
     if os.path.exists(manifest_path):
         try:
@@ -117,6 +140,19 @@ def main():
     for rel in ["README.md", "docs/STUDY_PLAN.md", "tools/launch.py", "tools/validate.py"]:
         if not os.path.exists(os.path.join(ROOT, rel)):
             err(f"missing monorepo file: {rel}")
+
+    # Coverage badge served to the README via shields.io (docs/coverage-badge.json);
+    # refreshed by the `badge` CI job after each successful unit-tests run.
+    badge_path = os.path.join(ROOT, "docs", "coverage-badge.json")
+    if not os.path.exists(badge_path):
+        err("missing monorepo file: docs/coverage-badge.json")
+    else:
+        try:
+            badge = json.load(open(badge_path, encoding="utf-8"))
+            if badge.get("label") != "coverage" or not badge.get("message"):
+                err("docs/coverage-badge.json: not a valid shields.io badge")
+        except Exception as e:
+            err(f"docs/coverage-badge.json is invalid JSON: {e}")
 
     for name in on_disk:
         check_project(name, args.expect_version)

@@ -1,5 +1,7 @@
 # Unity Learn — Monorepo (All 6 Pathways)
 
+[![code coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/brickbruce1975-ship-it/unity-learn-monorepo/main/docs/coverage-badge.json)](docs/coverage-badge.json)
+
 One repo containing code companions for **every Unity Learn pathway**: 375 curriculum items, 46 units/missions, 50+ C# scripts — each project below is a complete, openable Unity 6.3 LTS project with a tick-off curriculum tracker and one-click scene builders.
 
 | Project | Pathway | Scripts | Curriculum | Highlights |

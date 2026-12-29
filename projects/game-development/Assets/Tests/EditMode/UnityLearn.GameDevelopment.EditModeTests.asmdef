@@ -1,0 +1,21 @@
+{
+    "name": "UnityLearn.GameDevelopment.EditModeTests",
+    "rootNamespace": "UnityLearn.GameDevelopment.EditModeTests",
+    "references": [
+        "UnityLearn.GameDevelopment"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

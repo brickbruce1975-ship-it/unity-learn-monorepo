@@ -1,0 +1,21 @@
+{
+    "name": "UnityLearn.JuniorProgrammer.EditModeTests",
+    "rootNamespace": "UnityLearn.JuniorProgrammer.EditModeTests",
+    "references": [
+        "UnityLearn.JuniorProgrammer"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

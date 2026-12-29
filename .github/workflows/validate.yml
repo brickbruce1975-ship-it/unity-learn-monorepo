@@ -26,6 +26,49 @@ permissions:
   contents: read
 
 jobs:
+  # Top-level permissions stay read-only; the badge job below opts into
+  # contents: write for its own job only, so it can commit the refreshed
+  # docs/coverage-badge.json back to main. It runs only on pushes to main
+  # (never on PRs from forks, where the token is read-only) and only when
+  # the unit-tests job succeeded.
+  badge:
+    name: Refresh coverage badge
+    needs: [unit-tests]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download coverage artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: coverage-report
+          path: coverage-artifacts
+
+      - name: Regenerate badge JSON from Cobertura report
+        run: |
+          COB=$(find coverage-artifacts -name 'coverage.cobertura.xml' | head -1)
+          echo "Cobertura: $COB"
+          python3 tools/coverage_report.py "$COB" \
+            --fail-under 70 \
+            --badge-out docs/coverage-badge.json \
+            --summary-out /tmp/coverage-summary.md
+          cat docs/coverage-badge.json
+
+      - name: Commit refreshed badge (if changed)
+        run: |
+          if git diff --quiet -- docs/coverage-badge.json; then
+            echo "Badge unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/coverage-badge.json
+          git commit -m "chore(ci): refresh coverage badge [skip ci]"
+          git push
+
   validate:
     name: Validate project structure & build configs
     runs-on: ubuntu-latest
